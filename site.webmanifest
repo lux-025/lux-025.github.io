@@ -1,7 +1,7 @@
 {
-  "name": "[Your Name]",
-  "short_name": "[Short Name]",
-  "description": "Portfolio of [Your Name] — [Your brief description, e.g., CS graduate, Software Engineer, and open-source contributor.]",
+  "name": "[luxx]",
+  "short_name": "[luxx]",
+  "description": "Portfolio of [luxx] — [Your brief description, e.g., CS graduate, Software Engineer, and open-source contributor.]",
   "start_url": "/",
   "scope": "/",
   "icons": [
